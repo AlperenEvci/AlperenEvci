@@ -1,7 +1,7 @@
 
 
 <div align="Center" >
-  <img width ="850" height="470" src="/zenitsu-god-mode.gif"/>
+  <img width ="850" height="470" src="/cat1.gif"/>
 </div>
 
 ## 🌐 Socials:
@@ -65,5 +65,5 @@ addictions: ["Coffee", "Self Development "]
 [![](https://visitcount.itsvg.in/api?id=AlperenEvci&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <div align="Center" >
-  <img width ="850" height="350" src="/alt.png"/>
+  <img width ="850" height="470" src="/zenitsu-god-mode.gif"/>
 </div>
